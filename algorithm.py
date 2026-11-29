@@ -359,5 +359,6 @@ def reduce_series(op, f, start, end, e=None):
 	return s
 
 
-def newton_approximation(f, x, y):
+def newton_approximation(f, x):
+	"""Newton Method to approximate root of a funciton"""
 	pass
