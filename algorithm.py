@@ -357,3 +357,7 @@ def reduce_series(op, f, start, end, e=None):
 		s = op(s, f(n))
 		n += 1
 	return s
+
+
+def newton_approximation(f, x, y):
+	pass
